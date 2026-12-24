@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Personal invitation links</title><meta name="robots" content="noindex">
+<meta name="claude:search" content="Helper page for the wedding hosts: type guest names and get a personal invitation link for each, ready to send on WhatsApp.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css">
+<style>body{padding:48px 24px 80px;min-height:100vh}h1{font:400 48px/1.05 Vibes,cursive;color:var(--green);margin-bottom:14px}textarea{width:100%;min-height:150px;margin:20px 0 6px;padding:14px;font:18px/1.5 Tiro,serif;border:1px solid var(--green);border-radius:0;background:#fbf6ea;color:var(--ink)}li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid #1f4a3b55;overflow-wrap:anywhere}ul{list-style:none;padding:0;margin:0}.btn{flex:none;width:auto;margin:0}</style></head>
+<body><div><h1>Personal links</h1><p>Type one guest or family per line. Each gets a link with their name on the door. Names stay on this device.</p>
+<label for="names" class="sr">Guest names</label><textarea id="names" placeholder="Ramesh garu and family"></textarea><ul id="out"></ul></div>
+<script>{
+const base=location.origin+location.pathname.replace(/personal\.html$/,''),ta=document.getElementById('names'),out=document.getElementById('out');
+const draw=()=>{out.replaceChildren(...ta.value.split('\n').map(s=>s.trim().slice(0,60)).filter(Boolean).map(n=>{const li=document.createElement('li'),s=document.createElement('span'),a=document.createElement('a');s.textContent=n;a.className='btn';a.textContent='WhatsApp';a.target='_blank';a.rel='noopener noreferrer';a.href='https://wa.me/?text='+encodeURIComponent(`${n}, you are warmly invited to the wedding of Rachana & Sai Kiran.\nSumuhurtham: Sunday night, 27 December, at 3:16 am (early morning Monday, the 28th)\nLaxmi Gardens, Husnabad\n\nOpen the doors to your invitation:\n${base}?to=${encodeURIComponent(n)}`);li.append(s,a);return li}));try{localStorage.setItem('names',ta.value)}catch{}};
+try{ta.value=localStorage.getItem('names')||''}catch{}ta.oninput=draw;draw()}</script></body></html>

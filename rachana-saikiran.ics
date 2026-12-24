@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Rachana and Sai Kiran//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:haldi-rachana-saikiran-2026@invite
+DTSTAMP:20261223T120000Z
+DTSTART:20261226T053000Z
+DTEND:20261226T083000Z
+SUMMARY:Haldi: Rachana & Sai Kiran
+LOCATION:Our Home Sweet Home
+DESCRIPTION:Ask the family for the home address.
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:Haldi: Rachana & Sai Kiran
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:muhurtham-rachana-saikiran-2026@invite
+DTSTAMP:20261223T120000Z
+DTSTART:20261227T214600Z
+DTEND:20261228T014600Z
+SUMMARY:Sumuhurtham: Rachana & Sai Kiran
+LOCATION:Laxmi Gardens\, Nagaram Road\, Husnabad\, Dist. Siddipet
+DESCRIPTION:Night of Sunday 27 December\, 3:16 am on Monday the 28th. Map
+ : https://www.google.com/maps/search/?api=1&query=18.1355979\,79.2144771&
+ query_place_id=ChIJhUIHhBDIzDsRNf_kIdYQ1ns
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:Sumuhurtham: Rachana & Sai Kiran
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:lunch-rachana-saikiran-2026@invite
+DTSTAMP:20261223T120000Z
+DTSTART:20261228T070000Z
+DTEND:20261228T093000Z
+SUMMARY:Lunch: Rachana & Sai Kiran
+LOCATION:Laxmi Gardens\, Nagaram Road\, Husnabad\, Dist. Siddipet
+DESCRIPTION:Map: https://www.google.com/maps/search/?api=1&query=18.13559
+ 79\,79.2144771&query_place_id=ChIJhUIHhBDIzDsRNf_kIdYQ1ns
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:Lunch: Rachana & Sai Kiran
+END:VALARM
+END:VEVENT
+END:VCALENDAR
